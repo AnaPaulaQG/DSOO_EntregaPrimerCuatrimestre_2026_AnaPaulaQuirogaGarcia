@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\formpanelprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formpanelprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\formasignarturno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formasignarturno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formasignarturno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formasignarturno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formpanelprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formpanelprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formmodificacionturnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formmodificacionturnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formpanelprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formpanelprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formmodificacionturnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formmodificacionturnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\turno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:turno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formgestionusuariosroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formgestionusuariosroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\formgestionusuariosroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:formgestionusuariosroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\mascotaduenio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:mascotaduenio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|d:\\dsoo_entregaprimercuatrimestre_2026\\dsoo_entregaprimercuatrimestre_2026\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3161F319-E10C-4550-BD6F-F31873E771E4}|DSOO_EntregaPrimerCuatrimestre_2026.csproj|solutionrelative:mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 66,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 302,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormPanelPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormPanelPrincipal.cs",
+              "RelativeDocumentMoniker": "FormPanelPrincipal.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormPanelPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormPanelPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T12:22:27.414Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormAsignarTurno.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormAsignarTurno.cs",
+              "RelativeDocumentMoniker": "FormAsignarTurno.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormAsignarTurno.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormAsignarTurno.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T17:17:50.945Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormAsignarTurno.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormAsignarTurno.cs",
+              "RelativeDocumentMoniker": "FormAsignarTurno.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormAsignarTurno.cs",
+              "RelativeToolTip": "FormAsignarTurno.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowH8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T20:33:02.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormModificacionTurnos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormModificacionTurnos.cs",
+              "RelativeDocumentMoniker": "FormModificacionTurnos.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormModificacionTurnos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormModificacionTurnos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T20:34:46.01Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormLogin.cs",
+              "RelativeDocumentMoniker": "FormLogin.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T11:36:24.392Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormPanelPrincipal.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormPanelPrincipal.cs",
+              "RelativeDocumentMoniker": "FormPanelPrincipal.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormPanelPrincipal.cs",
+              "RelativeToolTip": "FormPanelPrincipal.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowDwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:25:37.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormPanelPrincipal.Designer.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormPanelPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "FormPanelPrincipal.Designer.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormPanelPrincipal.Designer.cs",
+              "RelativeToolTip": "FormPanelPrincipal.Designer.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowEkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T21:19:20.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormLogin.cs",
+              "RelativeDocumentMoniker": "FormLogin.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormLogin.cs",
+              "RelativeToolTip": "FormLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:22:29.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormModificacionTurnos.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormModificacionTurnos.cs",
+              "RelativeDocumentMoniker": "FormModificacionTurnos.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormModificacionTurnos.cs",
+              "RelativeToolTip": "FormModificacionTurnos.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:24:54.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Turno.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\Turno.cs",
+              "RelativeDocumentMoniker": "Turno.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\Turno.cs",
+              "RelativeToolTip": "Turno.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:19:14.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormGestionUsuariosRoles.cs [Design]",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormGestionUsuariosRoles.cs",
+              "RelativeDocumentMoniker": "FormGestionUsuariosRoles.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormGestionUsuariosRoles.cs [Design]",
+              "RelativeToolTip": "FormGestionUsuariosRoles.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T15:51:25.57Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormVeterinario.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormVeterinario.cs",
+              "RelativeDocumentMoniker": "FormVeterinario.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormVeterinario.cs",
+              "RelativeToolTip": "FormVeterinario.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:20:14.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormGestionUsuariosRoles.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormGestionUsuariosRoles.cs",
+              "RelativeDocumentMoniker": "FormGestionUsuariosRoles.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\FormGestionUsuariosRoles.cs",
+              "RelativeToolTip": "FormGestionUsuariosRoles.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:19:59.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MascotaDuenio.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\MascotaDuenio.cs",
+              "RelativeDocumentMoniker": "MascotaDuenio.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\MascotaDuenio.cs",
+              "RelativeToolTip": "MascotaDuenio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:18:47.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MongoDbContext.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\MongoDbContext.cs",
+              "RelativeDocumentMoniker": "MongoDbContext.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\MongoDbContext.cs",
+              "RelativeToolTip": "MongoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:16:09.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\Usuario.cs",
+              "RelativeDocumentMoniker": "Usuario.cs",
+              "ToolTip": "D:\\DSOO_EntregaPrimerCuatrimestre_2026\\DSOO_EntregaPrimerCuatrimestre_2026\\Usuario.cs",
+              "RelativeToolTip": "Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:06:14.709Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
